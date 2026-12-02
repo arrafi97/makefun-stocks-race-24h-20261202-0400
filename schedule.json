@@ -1,0 +1,243 @@
+{
+ "allocation_usd": {
+  "NVDAX": 400,
+  "QQQX": 150,
+  "SPYX": 150,
+  "TSLAX": 300
+ },
+ "predicted_dev_pnl_usd": 73.39,
+ "roundtrips": 33,
+ "trades": [
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 23,
+   "sell_bar": 36,
+   "qty": 260277193,
+   "notional": 400000000
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 160,
+   "sell_bar": 178,
+   "qty": 263357384,
+   "notional": 400564556
+  },
+  {
+   "symbol": "QQQX",
+   "buy_bar": 160,
+   "sell_bar": 476,
+   "qty": 22678046,
+   "notional": 150000000
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 160,
+   "sell_bar": 483,
+   "qty": 72877183,
+   "notional": 300000000
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 202,
+   "sell_bar": 340,
+   "qty": 263367724,
+   "notional": 401175676
+  },
+  {
+   "symbol": "SPYX",
+   "buy_bar": 211,
+   "sell_bar": 478,
+   "qty": 20257670,
+   "notional": 150000000
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 356,
+   "sell_bar": 366,
+   "qty": 263554539,
+   "notional": 404347118
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 380,
+   "sell_bar": 460,
+   "qty": 265016922,
+   "notional": 415942939
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 507,
+   "sell_bar": 517,
+   "qty": 267000999,
+   "notional": 424518871
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 553,
+   "sell_bar": 627,
+   "qty": 72979562,
+   "notional": 303467902
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 580,
+   "sell_bar": 605,
+   "qty": 269340623,
+   "notional": 424965059
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 628,
+   "sell_bar": 631,
+   "qty": 271076670,
+   "notional": 427645991
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 631,
+   "sell_bar": 635,
+   "qty": 73260555,
+   "notional": 303818580
+  },
+  {
+   "symbol": "SPYX",
+   "buy_bar": 636,
+   "sell_bar": 659,
+   "qty": 20262399,
+   "notional": 150352149
+  },
+  {
+   "symbol": "QQQX",
+   "buy_bar": 640,
+   "sell_bar": 659,
+   "qty": 22776671,
+   "notional": 151238301
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 641,
+   "sell_bar": 649,
+   "qty": 273617729,
+   "notional": 429065583
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 642,
+   "sell_bar": 645,
+   "qty": 73281942,
+   "notional": 305677554
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 651,
+   "sell_bar": 655,
+   "qty": 73324370,
+   "notional": 306508154
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 653,
+   "sell_bar": 658,
+   "qty": 274173848,
+   "notional": 432908525
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 663,
+   "sell_bar": 680,
+   "qty": 73649326,
+   "notional": 307392616
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 674,
+   "sell_bar": 705,
+   "qty": 278549067,
+   "notional": 437682265
+  },
+  {
+   "symbol": "QQQX",
+   "buy_bar": 675,
+   "sell_bar": 1023,
+   "qty": 22883087,
+   "notional": 151990690
+  },
+  {
+   "symbol": "SPYX",
+   "buy_bar": 677,
+   "sell_bar": 1034,
+   "qty": 20311601,
+   "notional": 150576935
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 690,
+   "sell_bar": 751,
+   "qty": 73775141,
+   "notional": 309477740
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 714,
+   "sell_bar": 718,
+   "qty": 279028843,
+   "notional": 442359349
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 757,
+   "sell_bar": 766,
+   "qty": 281651755,
+   "notional": 443299171
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 757,
+   "sell_bar": 784,
+   "qty": 74000757,
+   "notional": 312753168
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 813,
+   "sell_bar": 831,
+   "qty": 282797117,
+   "notional": 444462117
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 881,
+   "sell_bar": 993,
+   "qty": 284802377,
+   "notional": 445133357
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 947,
+   "sell_bar": 1008,
+   "qty": 74365103,
+   "notional": 313828725
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 1039,
+   "sell_bar": 1060,
+   "qty": 287308966,
+   "notional": 448797082
+  },
+  {
+   "symbol": "NVDAX",
+   "buy_bar": 1127,
+   "sell_bar": 1265,
+   "qty": 288914648,
+   "notional": 450000000
+  },
+  {
+   "symbol": "TSLAX",
+   "buy_bar": 1132,
+   "sell_bar": 1265,
+   "qty": 74820002,
+   "notional": 315447399
+  }
+ ]
+}
